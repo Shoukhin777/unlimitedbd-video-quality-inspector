@@ -1,0 +1,15 @@
+{
+  "width": 320,
+  "height": 240,
+  "expected_seconds": 2,
+  "tolerance_seconds": 0.3,
+  "require_audio": true,
+  "observed": {
+    "width": 320,
+    "height": 240,
+    "seconds": 2,
+    "has_audio": true,
+    "freeze_events": 0,
+    "silence_events": 0
+  }
+}

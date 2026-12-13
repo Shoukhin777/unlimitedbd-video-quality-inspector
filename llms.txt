@@ -1,0 +1,18 @@
+# UnlimitedBD Video Quality Inspector
+
+> Inspect local MP4/MOV media using bounded FFprobe metadata and FFmpeg freeze/silence detection, reporting review candidates rather than treating creative stillness as a defect.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Expected dimensions, duration tolerance and audio requirement; fixture analysis or trusted local video and installed binaries.
+
+Outputs: Video format and duration compliance, detected freeze and silence event counts, explicit review status.
+
+Limits: Trusted local files only; no arbitrary FFmpeg flags, file modification or automatic quality approval. Freeze and silence events may be intentional. No visual aesthetic, speech, caption or perceptual quality certification. Limits: 120 seconds maximum media duration, 512 MiB input, 1920x1080 analysis via scaling.
